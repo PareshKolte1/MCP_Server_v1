@@ -1,0 +1,30 @@
+https://chatgpt.com/share/69175a88-79ec-8007-8900-b5e7ced18769
+
+
+Route URL on BTP -
+
+https://mcp-server-humble-chimpanzee-aq.cfapps.eu10-004.hana.ondemand.com
+https://mcp-server-humble-chimpanzee-aq.cfapps.eu10-004.hana.ondemand.com/mcp/run/hello_tool
+
+{
+  "clientid": "sb-na-ce800b01-d4a5-48f8-971b-eec6df68612b!t189146",
+  "xsappname": "na-ce800b01-d4a5-48f8-971b-eec6df68612b!t189146",
+  "clientsecret": "29XDM6+mNLccKcDGqN6rbfmWtfs=",
+  "url": "https://tietoawsoffdev.authentication.eu10.hana.ondemand.com",
+ 
+}
+
+
+MCP_SERVER_URL=https://<your_mcp_server_url> 
+SAP_API_BASE_URL=https://<your_s4hana_api_url> SAP_USERNAME=<user> 
+SAP_PASSWORD=<password or destination reference> 
+BTP_CONNECTOR_URL=https://<btp_connector_url>
+
+
+
+MCP_SERVER_URL=http://localhost:8000
+
+SAP_API_BASE_URL=http://tiecie8d.sapdemo.tieto.com:50000/sap/opu/odata/sap/API_SALES_ORDER_SRV
+SAP_USERNAME=gaikxpra
+SAP_PASSWORD=Aug@2022
+BTP_CONNECTOR_URL=https//tiecie8d.sapdemo.tieto.com:50000

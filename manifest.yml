@@ -1,0 +1,12 @@
+applications:
+  - name: mcp-server-pk
+    memory: 512M
+    instances: 1
+    buildpacks:
+      - python_buildpack
+    command: python server.py
+    env:
+      DESTINATION_NAME: "E8D"
+    services:
+      - destination-service-pk
+      - connectivity-service-pk
